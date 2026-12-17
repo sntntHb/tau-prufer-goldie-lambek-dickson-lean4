@@ -3,6 +3,7 @@
 [![Lean 4](https://img.shields.io/badge/Lean-v4.36.0-blue.svg)](https://lean-lang.org/)
 [![Dependencies](https://img.shields.io/badge/Dependencies-Init--only-brightgreen.svg)](TauPruferTorsionTheories.lean)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![unsolved-science PR #4990](https://img.shields.io/badge/unsolved--science-PR%20%234990-purple.svg)](https://github.com/Okidoki9903/unsolved-science/pull/4990)
 
 Resolution and standalone pure Lean 4 (`v4.36.0`, `Init`-only) formalization of **Problem 11.2 (first part)** from:
 
