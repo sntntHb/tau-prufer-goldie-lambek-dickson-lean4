@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software or formalization, please cite it as below."
+title: "Characterization of τ-Prüfer Rings for the Goldie, Lambek, and Dickson Torsion Theories (Lean 4)"
+authors:
+  - family-names: Takeyama
+    given-names: Keito
+repository-code: "https://github.com/sntntHb/tau-prufer-goldie-lambek-dickson-lean4"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-23"
+doi: "10.5281/zenodo.25543364"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25543364"
+    description: "Zenodo archive for v1.0.0"
+  - type: doi
+    value: "10.5281/zenodo.25543363"
+    description: "Zenodo concept DOI (all versions)"

@@ -1,6 +1,6 @@
 # Characterization of $\tau$-Prüfer Rings for the Goldie, Lambek, and Dickson Torsion Theories (Lean 4)
 
-[![Lean 4](https://img.shields.io/badge/Lean-v4.36.0-blue.svg)](https://lean-lang.org/)
+[![Lean 4](https://img.shields.io/badge/Lean-v4.36.0-blue.svg)](https://lean-lang.org/) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25543364.svg)](https://doi.org/10.5281/zenodo.25543364)
 [![Dependencies](https://img.shields.io/badge/Dependencies-Init--only-brightgreen.svg)](TauPruferTorsionTheories.lean)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![unsolved-science PR #4990](https://img.shields.io/badge/unsolved--science-PR%20%234990-purple.svg)](https://github.com/Okidoki9903/unsolved-science/pull/4990)
@@ -67,3 +67,9 @@ lean TauPruferTorsionTheories.lean
 # Run independent Python verification + static audit + live Lean check
 python verify_all.py
 ```
+
+## Citation
+
+- **Version DOI (`v1.0.0`):** [10.5281/zenodo.25543364](https://doi.org/10.5281/zenodo.25543364)
+- **Concept DOI (all versions):** [10.5281/zenodo.25543363](https://doi.org/10.5281/zenodo.25543363)
+- **Zenodo Record:** https://zenodo.org/record/25543364

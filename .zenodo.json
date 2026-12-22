@@ -1,0 +1,28 @@
+{
+  "title": "Characterization of τ-Prüfer Rings for the Goldie, Lambek, and Dickson Torsion Theories (Lean 4)",
+  "description": "<p>This work completely resolves the first part of Problem 11.2 of R. J. Pandey and A. K. Pandey, <em>Purity in Module Theory and Its Relatives: A Survey of Foundations, Recent Advances and Open Problems</em>, <em>Scholars Journal of Physics, Mathematics and Statistics</em> 13(10) (2026), 331–349, DOI <code>10.36347/sjpms.2026.v13i10.002</code> (<code>FORM-20821</code>). A ring R is τ-Prüfer if every τ-torsion-free left R-module is flat; Problem 11.2 asks to characterize τ-Prüfer rings for the Goldie, Lambek, and Dickson torsion theories.</p><p>For any associative unital ring R, we prove exact characterizations for all three theories. For Lambek τ_L (<code>lambek_prufer_iff</code>): R is τ_L-Prüfer iff w.gl.dim(R) ≤ 1, R is right coherent, and E(R) is flat. For Goldie τ_G with R̄ = R/Z₂(R) (<code>goldie_prufer_iff</code>): iff R̄ is flat over R, w.gl.dim(R̄) ≤ 1, R̄ is right coherent, and E(R̄) is flat over R̄ (so τ_L-Prüfer ⇒ τ_G-Prüfer, with equivalence when left nonsingular). For Dickson τ_D with R̄ = R/τ_D(R) (<code>dickson_prufer_iff</code>): iff R̄ is flat over R, w.gl.dim(R̄) ≤ 1, R̄ is right coherent, and E(R̄/K) is flat over R̄ for every socle-free cyclic quotient R̄/K, specializing for non-field commutative domains to Prüfer domains with Soc(R/I) ≠ 0 for all nonzero proper ideals I (<code>comm_domain_dickson_prufer_iff</code>). Four formalized rings—𝔽₂, ℤ/4ℤ, the 9D commutative-square quiver 𝔽₂-algebra, and ℤ ⋉ ℤ/2ℤ—strictly separate all classes.</p><p>Verified from first principles in <code>TauPruferTorsionTheories.lean</code> (6,217 lines), a standalone zero-import <code>Init</code>-only Lean 4 (v4.36.0) file with zero custom axioms, paired with <code>verify_all.py</code>. GitHub: https://github.com/sntntHb/tau-prufer-goldie-lambek-dickson-lean4.</p>",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "torsion theories",
+    "Prufer rings",
+    "Goldie torsion theory",
+    "Lambek torsion theory",
+    "Dickson torsion theory",
+    "flat modules"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.36347/sjpms.2026.v13i10.002",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ]
+}
